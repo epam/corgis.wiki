@@ -1,5 +1,7 @@
 _Put here all your questions in random order_
 
+* What are communication channels - Telegram, Discord, Slack, etc. to follow, especially on tech topics?
+* Is our overall approach with forking the repo and working on it in EPAM github account is OK for you? We won;t commit into your repo until very end.
 * Do we have some kind of design layout or do we have creative freedom, starting from an already existing design?
 -> https://corgis.near.org/
 * What are the exact chances of corgis rarity generating?
