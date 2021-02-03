@@ -1,5 +1,3 @@
-# Welcome to the corgis wiki!
-
 Here we can find all the related documentation to developing smart contracts in NEAR.
 
 https://docs.near.org/docs/roles/developer/quickstart
