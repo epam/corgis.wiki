@@ -1,6 +1,6 @@
 This page describes general guidelines for developing.
 
-## `.gitignore`
+## Patterns in `.gitignore`
 
 - Ignore patterns should be as precise as possible
 - Directory patterns should use a trailing slash `/`
