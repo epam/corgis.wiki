@@ -2,7 +2,7 @@
   <li>How-tos
     <ul>
       <li>[[Corgis workflow and JS API|Corgis-workflow-and-JS-API]]</li>
-      <li>Sub-page two</li>
+      <li>[[Nonfungible tokens|Nonfungible-tokens]]</li>
     </ul>
 </li>
 </ul>
