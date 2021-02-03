@@ -27,7 +27,7 @@ Corgi {
 }
 ```
 
-In viewMethods and changeMethods we define methodNames which are then set in contract properties and fetched from connection.provider.query
+In viewMethods and changeMethods we define methodNames which are then set in contract properties and fetched from RPC
 
 for each of viewMethods applied the next function:
 
