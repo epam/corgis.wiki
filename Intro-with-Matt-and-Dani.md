@@ -1,5 +1,5 @@
 * What are communication channels?
-> Discord preferred, Dani and Alexandra will create a private channel there for specific questions on Corgis/relationships/"Product Owner" questions. Matt is main partner. Invite link to our NEAR Discord: https://discord.gg/GaFPQaU4
+> Discord preferred, Dani and Alexandra will create a private channel there for specific questions on Corgis/relationships/"Product Owner" questions. Matt is main partner.
 > Periodic call sync, cadence tbd, e.g. 1x week - to be setup by Alexandra and Dani
 > Urgent help on generic tech topics -> post to Dev channel in Discord, or post to StackOverflow
 
