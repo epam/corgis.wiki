@@ -29,3 +29,7 @@ From the NEAR Quickstart:
 
 Even if it not recommended, it might be well suitable for automated test.
 That is why we might want to use `localnet` to test our CI/CD pipeline.
+
+## Corgies deployed
+- original version (does not work): https://corgis.near.org/
+- work-in-progress version: tbd
