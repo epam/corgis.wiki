@@ -13,8 +13,9 @@ https://docs.near.org/docs/roles/developer/quickstart
 Here is a description of the networks available in NEAR with links to Network Explorers and Wallets:
 https://docs.near.org/docs/roles/developer/networks
 
-Status of all networks: 
-https://status.nearprotocol.com/
+Status of all networks: https://status.nearprotocol.com/
+
+If you want to run your own Betanet or Testnet: https://github.com/near/nearup
 
 ## Local network
 In particular there is the `localnet`, for local development.
