@@ -1,1 +1,1 @@
-[[Kick-off Meeting|meeting-2020-02-01]
+[[Kick-off Meeting|meeting-2020-02-01]]
