@@ -9,15 +9,13 @@ This is the account that creates and deploys the contracts below.
 On the other hand, `$ACCOUNT_NAME` refers to the end user account that uses the
 corgi site.
 
-
 ## Display global list of corgis
 
 ```sh
-near view $CONTRACT_NAME displayGolbalCorgis
+near view $CONTRACT_NAME displayGlobalCorgis
 ```
 
 This command returns all corgis that have been created.
-
 
 ## Create corgi
 
@@ -27,7 +25,6 @@ you must be logged in with the `$ACCOUNT_NAME`.
 ```sh
 near --accountId $ACCOUNT_NAME call $CONTRACT_NAME createCorgi '{"name":"doggydog", "color":"green", "backgroundColor":"red","quote":"Test contract from cli"}'
 ```
-
 
 ## Get corgi list
 

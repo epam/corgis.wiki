@@ -99,7 +99,7 @@ const contract = await new nearlib.Contract(
   nearConfig.contractName,
   {
     // View methods are read only. They don't modify the state, but usually return some value.
-    viewMethods: ["getCorgi", "getCorgisList", "displayGolbalCorgis"],
+    viewMethods: ["getCorgi", "getCorgisList", "displayGlobalCorgis"],
     // Change methods can modify the state. But you don't receive the returned value when called.
     changeMethods: ["transferCorgi", "createCorgi", "deleteCorgi"],
     // Sender is the account ID to initialize transactions.
@@ -127,7 +127,7 @@ export const ContractContextProvider = ({ Contract, children }) => {
 }
 ```
 
-In the ContractContextProvider we should also define methods: clear, getCorgi, getCorgisList, displayGolbalCorgis, transferCorgi, createCorgi, deleteCorgi and then bind them with Contract methods and reducer.
+In the ContractContextProvider we should also define methods: clear, getCorgi, getCorgisList, displayGlobalCorgis, transferCorgi, createCorgi, deleteCorgi and then bind them with Contract methods and reducer.
 
 After that we should add ContractContextProvider the App.js
 
