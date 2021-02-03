@@ -1,4 +1,4 @@
-Welcome to the corgis wiki!
+# Welcome to the corgis wiki!
 
 Here we can find all the related documentation to developing smart contracts in NEAR.
 
@@ -10,12 +10,14 @@ https://docs.near.org/docs/roles/developer/quickstart
 - Description of NEAR networks
 - How to develop smart contract in both Rust and AssemblyScript
 
-## Local network
-
-Here is a description of the networks available in NEAR.
-
+## Networks
+Here is a description of the networks available in NEAR with links to Network Explorers and Wallets:
 https://docs.near.org/docs/roles/developer/networks
 
+Status of all networks: 
+https://status.nearprotocol.com/
+
+## Local network
 In particular there is the `localnet`, for local development.
 From the NEAR Quickstart:
 
