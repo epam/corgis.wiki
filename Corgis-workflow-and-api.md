@@ -139,5 +139,5 @@ After that we should add ContractContextProvider the App.js
 And finally we can have an access to them in every component:
 
 ```
-useContext(ContractContext)
+const useContract = useContext(ContractContext)
 ```
