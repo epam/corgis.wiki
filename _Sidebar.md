@@ -1,7 +1,7 @@
 <ul>
   <li>How-tos
     <ul>
-      <li>Sub-page</li>
+      <li>[[Corgis workflow and JS API|Corgis-workflow-and-JS-API]]</li>
       <li>Sub-page two</li>
     </ul>
 </li>
