@@ -11,7 +11,7 @@
   <li>Meeting minutes
     <ul>
       <li>[[Kick-off Meeting|01.02.2020---Kick-off-Meeting]]</li>
-      <li>[[Intro with Matt and Dani|meeting-2020-02-02]]</li>
+      <li>[[Intro with Matt and Dani|Intro-with-Matt-and-Dani]]</li>
     </ul>
 </li>
 </ul>
