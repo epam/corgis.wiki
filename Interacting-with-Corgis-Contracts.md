@@ -1,3 +1,4 @@
+_This page might be better off into the repo itself inside a Markdown file_
 
 Here is a quick reference on how to interact with the NEAR Blockchain,
 using the `near-cli`.
