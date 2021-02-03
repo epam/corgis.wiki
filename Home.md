@@ -34,6 +34,7 @@ That is why we might want to use `localnet` to test our CI/CD pipeline.
 ## Corgies in action
 - original version (does not work): https://corgis.near.org/
 - work-in-progress version: tbd
+- local development version (cloned from this repo) seems to work
 
 ## Various resources
 - NEAR Protocol on Coinmarketcap: https://coinmarketcap.com/currencies/near-protocol/
