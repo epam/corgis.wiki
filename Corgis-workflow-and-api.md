@@ -1,11 +1,11 @@
-First you need to know what the Contract and Corgi interfaces are:
+First you need to know what the [Contract](https://near.github.io/near-api-js/classes/_contract_.contract.html) and Corgi interfaces are:
 
 ```
 Contract {
-  readonly account: (Account)[https://near.github.io/near-api-js/classes/_account_.account.html];
+  readonly account: Account;
   readonly contractId: string;
 
-  constructor(account: (Account)[https://near.github.io/near-api-js/classes/_account_.account.html], contractId: string, options: {
+  constructor(account: Account, contractId: string, options: {
     viewMethods: string[];
     changeMethods: string[];
   }
