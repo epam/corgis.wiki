@@ -10,7 +10,7 @@
 <ul>
   <li>Meeting minutes
     <ul>
-      <li>[[Kick-off Meeting|meeting-2020-02-01]]</li>
+      <li>[[Kick-off Meeting|01.02.2020---Kick-off-Meeting]]</li>
       <li>[[Intro with Matt and Dani|meeting-2020-02-02]]</li>
     </ul>
 </li>
