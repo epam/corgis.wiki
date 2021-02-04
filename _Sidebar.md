@@ -1,6 +1,5 @@
 <ul>
   <li>How-tos
-    <ul>
 <li>[[Development tips|Development]]</li>
       <li>[[Corgis workflow and JS API|Corgis-workflow-and-JS-API]]</li>
       <li>[[Nonfungible tokens|Nonfungible-tokens]]</li>
