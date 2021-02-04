@@ -33,7 +33,7 @@ That is why we might want to use `localnet` to test our CI/CD pipeline.
 
 ## Corgis in action
 - original version (does not work): https://corgis.near.org/
-- work-in-progress version: tbd
+- work-in-progress version: https://epam.github.io/corgis/
 - local development version (cloned from this repo) seems to work
 
 ## Various resources
