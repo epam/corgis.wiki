@@ -11,7 +11,9 @@ In this file, you can check the the code styling and rules. Using these rules is
 const foo = 'foo';
 const num = 2;
 let bar = 'bar';
-bar = foo;
+
+bar = foo; // this one is fine
+foo = bar; // will be error
 ```
 
 ## Tabs and indentation
@@ -109,9 +111,9 @@ if (i > 10) {
 
 ```javascript
 const a = 0;
-const b = (i == j || j > 5);
+const b = i == j || j > 5;
 const c = (j << 2) & 4;
-const d = a += 1;
+const d = (a += 1);
 const e = a + d;
 ```
 
@@ -203,15 +205,14 @@ async function foo() {
   if (!!bar) {
     doSomething();
   }
-};
+}
 
 // but not this
-async function foo()
-{
+async function foo() {
   const bar = await fetchBar();
 
   if (!!bar) doSomething();
-};
+}
 ```
 
 ## Wrapping
