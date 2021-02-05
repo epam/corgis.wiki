@@ -9,6 +9,7 @@ In this file, you can check the the code styling and rules. Using these rules is
 
 ```javascript
 const foo = 'foo';
+const num = 2;
 let bar = 'bar';
 bar = foo;
 ```
@@ -26,7 +27,7 @@ bar = foo;
 
 ```javascript
 function foo() {
-  const bar = 'bar',
+  const bar = 'bar';
 
   switch (bar) {
     case 'bar':
@@ -38,7 +39,7 @@ function foo() {
       break;
 
     default:
-      alert('default')
+      alert('default');
       break;
   }
 }
@@ -50,7 +51,7 @@ function foo() {
 - Single quotes are preferred to double quotes. Exceptionally, double quotes might be used if single quotes would require escaping
 
 ```javascript
-const foo = 'just a string',
+const foo = 'just a string';
 const bar = "I'm using single quotes inside";
 ```
 
@@ -82,8 +83,13 @@ if (i > 10) {
       case 0:
         alert('zero');
         break;
+
       case 1:
         alert('one');
+        break;
+
+      default:
+        alert('default');
         break;
     }
   }
@@ -102,10 +108,10 @@ if (i > 10) {
   - shift operators (<<,>>,>>>, ...)
 
 ```javascript
-const a = 0,
-const b = (i == j || j > 5),
-const c = (j << 2) & 4,
-const d = a += 1,
+const a = 0;
+const b = (i == j || j > 5);
+const c = (j << 2) & 4;
+const d = a += 1;
 const e = a + d;
 ```
 
@@ -147,7 +153,7 @@ var foo = function () {
     } catch (error) {
       alert('Failure: ' + error.message);
     } finally {
-      alert('fawfAWFawFawfawFAWFFawfFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF');
+      alert('Finally!!');
     }
   } else {
     doSomethingElse();
@@ -160,7 +166,7 @@ var foo = function () {
 - Do not add within:
   - brackets
   - object literal braces
-  - function call, function declaration, 'if', 'for', 'while', 'switch' or 'catch' parentheses
+  - function call, function declaration, `if`, `for`, `while`, `switch` or `catch` parentheses
 
 ### In ternary operators
 
@@ -187,7 +193,8 @@ const c = j > 5 ? 'j > 5' : 'j <= 5';
 ## Braces
 
 We use egyptian braces.
-Also, braces are required in every block elements, even if they are oneliners ('if', 'while', 'do...while', 'try...catch...finally', etc...)
+Also, braces are required in every block elements, even if they are oneliners (`if`, `while`, `do...while`, `try...catch...finally`, etc...)
+
 ```javascript
 // do this
 async function foo() {
