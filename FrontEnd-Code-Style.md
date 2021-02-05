@@ -224,6 +224,12 @@ We use a soft wrap of 120 characters long. Also:
 - Object literals must always be chopped
 
 ```javascript
+foo() {};
+
+foo() {
+  // do something
+};
+
 foo(arg1, arg2);
 
 foo(
@@ -232,6 +238,13 @@ foo(
   ...
   arg10,
 );
+
+foo(
+  arg1,
+  arg2,
+  ...
+  arg10,
+) {};
 
 foo(
   arg1,
