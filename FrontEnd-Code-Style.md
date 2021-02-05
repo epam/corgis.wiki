@@ -25,7 +25,7 @@ foo = bar; // will be error
 - Empty lines must not keep indents
 - Blank lines can be added for readability
 - 2 consecutive blank lines are allowed
-- 'case' branches in switch statements must be indented
+- `case` branches in switch statements must be indented
 
 ```javascript
 function foo() {
