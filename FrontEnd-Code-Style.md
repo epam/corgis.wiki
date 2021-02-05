@@ -72,11 +72,11 @@ foo();
 ```
 
 - Add after:
-  - 'if'
-  - 'for'
-  - 'while'
-  - 'switch'
-  - 'catch'
+  - `if`
+  - `for`
+  - `while`
+  - `switch`
+  - `catch`
 
 ```javascript
 if (i > 10) {
@@ -129,23 +129,23 @@ bar = !foo;
 
 - Add before:
   - function
-  - 'if'
-  - 'else'
-  - 'for'
-  - 'while'
-  - 'do'
-  - 'switch'
-  - 'try'
-  - 'catch'
-  - 'finally'
+  - `if`
+  - `else`
+  - `for`
+  - `while`
+  - `do`
+  - `switch`
+  - `try`
+  - `catch`
+  - `finally`
 
 ### Before keywords
 
 - Add before:
-  - 'else'
-  - 'while'
-  - 'catch'
-  - 'finally'
+  - `else`
+  - `while`
+  - `catch`
+  - `finally`
 
 ```javascript
 var foo = function () {
@@ -173,10 +173,10 @@ var foo = function () {
 ### In ternary operators
 
 - Add
-  - before '?'
-  - after '?'
-  - before ':'
-  - after ':'
+  - before `?`
+  - after `?`
+  - before `:`
+  - after `:`
 
 ```javascript
 const c = j > 5 ? 'j > 5' : 'j <= 5';
