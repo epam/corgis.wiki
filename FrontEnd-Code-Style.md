@@ -26,7 +26,7 @@ bar = foo;
 
 ```javascript
 function foo() {
-  const bar = 'bar',
+  const bar = 'bar';
 
   switch (bar) {
     case 'bar':
@@ -50,7 +50,7 @@ function foo() {
 - Single quotes are preferred to double quotes. Exceptionally, double quotes might be used if single quotes would require escaping
 
 ```javascript
-const foo = 'just a string',
+const foo = 'just a string';
 const bar = "I'm using single quotes inside";
 ```
 
