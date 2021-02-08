@@ -11,7 +11,7 @@ https://docs.near.org/docs/roles/developer/quickstart
 
 ## Networks
 Here is a description of the networks available in NEAR with links to Network Explorers and Wallets:
-https://docs.near.org/docs/roles/developer/networks
+https://docs.near.org/docs/concepts/networks
 
 Status of all networks: https://status.nearprotocol.com/
 
