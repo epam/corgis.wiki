@@ -4,7 +4,6 @@
 <li>[[Development tips|Development]]</li>
       <li>[[Corgis workflow and JS API|Corgis-workflow-and-JS-API]]</li>
       <li>[[Nonfungible tokens|Nonfungible-tokens]]</li>
-<li>[[Interacting with Corgis Contract|Interacting-with-Corgis-Contracts]]</li>
     </ul>
 </li>
 </ul>
