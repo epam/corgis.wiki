@@ -1,12 +1,9 @@
 Welcome to the corgis wiki!
 Here we can find all the related documentation to developing smart contracts in NEAR.
 
-https://docs.near.org/docs/roles/developer/quickstart
+https://docs.near.org/docs/develop/contracts/overview
 
-- Why better use the `testnet` when developing
 - Definition of Smart Contracts (good comparison with serverless functions)
-- Definition of Gas
-- Description of NEAR networks
 - How to develop smart contract in both Rust and AssemblyScript
 
 ## Networks
