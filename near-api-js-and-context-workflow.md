@@ -56,7 +56,7 @@ nearlib.keyStores.BrowserLocalStorageKeyStore();
 
 [Signer](https://near.github.io/near-api-js/classes/_signer_.signer.html) - it is a class which consists of methods that use your accountId and networkId (one of the targeted network described above).
 
-Well, we should create `async function InitContract()`. The next step is to establish the connection with RPC. We can do it like this:
+Well, we should create `async function InitContract()` and `nearConfig`. The next step is to establish the connection with RPC. We can do it like this:
 
 ```javascript
 const near = await nearlib.connect(nearConfig);
