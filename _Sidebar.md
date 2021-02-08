@@ -21,7 +21,7 @@
 <ul>
   <li>Code Style
     <ul>
-      <li>[[FrontEnd|FrontEnd Code Style]]</li>
+      <li>[[FrontEnd|FrontEnd-Code-Style]]</li>
     </ul>
   </li>
 </ul>
