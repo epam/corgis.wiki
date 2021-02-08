@@ -2,7 +2,7 @@
 
 First we need to know what the [Contract](https://near.github.io/near-api-js/classes/_contract_.contract.html) interface is:
 
-```typescript
+```javascript
 class Contract {
   readonly account: Account;
   readonly contractId: string;
@@ -33,7 +33,7 @@ Before FrontEnd app start we must initialize Contract to use it in future. First
 
 Take a look on it's interface:
 
-```typescript
+```javascript
 type NearConfig = {
   keyStore?: KeyStore;
   signer?: Signer;
@@ -159,7 +159,7 @@ async functionCall(contractId, methodName, args, gas, amount) {
 
 ## React Context
 
-Well, after all we need to be able to interact with API using UI. We will use React Context to do this, so our `InitContract` should return contract, currentUser, nearConfig, walletConnection and near. We already created all the variables and established the connection in the body of function so now we can just return them.
+Well, after all we need to be able to interact with API using UI. We will use React Context to do this, so our `InitContract` should return `contract`, `currentUser`, `nearConfig`, `walletConnection` and `near`. We already created all the variables and established the connection in the body of function so now we can just return them.
 
 ```javascript
 return {
@@ -189,7 +189,7 @@ window.nearInitPromise = InitContract()
   .catch(console.error);
 ```
 
-So, we need to create NearContext and ContractContext like so:
+So, we need to create `NearContext` and `ContractContext` like so:
 
 ```javascript
 export const ContractContext = React.createContext();
@@ -201,7 +201,7 @@ export const ContractContextProvider = ({ Contract, children }) => {
 };
 ```
 
-We use reducer to interact with the state. So, in the `ContractContextProvider` we need to define methods: clear, getCorgi, getCorgisList, displayGlobalCorgis, transferCorgi, createCorgi, deleteCorgi and then bind them with Contract methods and reducer.
+We use reducer to interact with the state. So, in the `ContractContextProvider` we need to define methods: `clear`, `getCorgi`, `getCorgisList`, `displayGlobalCorgis`, `transferCorgi`, `createCorgi`, `deleteCorgi` and then bind them with the Contract methods and reducer.
 
 Example:
 
@@ -219,7 +219,7 @@ const createCorgi = useCallback(
 );
 ```
 
-In the `NearContextProvider` we also define signIn and signOut methods:
+In the `NearContextProvider` we also define `signIn` and `signOut` methods:
 
 ```javascript
 const signIn = useCallback(() => {
