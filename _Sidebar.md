@@ -2,9 +2,9 @@
   <li>How-tos
     <ul>
       <li>[[Development tips|Development]]</li>
-      <li>[[near-api-js workflow|near-api-js-workflow]]</li>
       <li>[[Corgis workflow|Corgis-workflow]]</li>
       <li>[[Nonfungible tokens|Nonfungible-tokens]]</li>
+      <li>[[near-api-js workflow|near-api-js-workflow]]</li>
     </ul>
   </li>
 </ul>
