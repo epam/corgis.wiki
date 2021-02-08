@@ -4,7 +4,7 @@
       <li>[[Development tips|Development]]</li>
       <li>[[Corgis workflow|Corgis-workflow]]</li>
       <li>[[Nonfungible tokens|Nonfungible-tokens]]</li>
-      <li>[[near-api-js workflow|near-api-js-workflow]]</li>
+      <li>[[near-api-js and context workflow|near-api-js-and-context-workflow]]</li>
     </ul>
   </li>
 </ul>
