@@ -1,6 +1,6 @@
 ## Introduction
 
-In this document you can check the code styling and rules. Using these rules is strongly advisable when contributing to Corgis project.
+In this document you can check the general FrontEnd code styling and rules. Using these rules is strongly advisable when contributing to Corgis project.
 
 ## Variable declaration
 
