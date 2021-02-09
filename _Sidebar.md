@@ -21,7 +21,11 @@
 <ul>
   <li>Code Style
     <ul>
-      <li>[[FrontEnd|FrontEnd-Code-Style]]</li>
+      <ul>
+        <li>[[JavaScript|JavaScript-Code-Style]]</li>
+        <li>[[BEM methodology|BEM-methodology]]</li>
+        <li>[[React|React-Code-Style]]</li>
+      </ul>
     </ul>
   </li>
 </ul>
