@@ -12,7 +12,7 @@ In Rust we use u128 (128-bit unsigned integer) to store Ⓝ.
 > NEP - NEAR Extension Proposal
 * Nonfungible Token Standard: https://github.com/near/NEPs/pull/4
 * Fungible Token Standard: https://github.com/near/NEPs/pull/21
-* [Many videos on Youtube](https://www.youtube.com/results?search_query=non+fungible+token) (best to be found): 
+* https://www.youtube.com/watch?v=Y-HYCcYVmz8&feature=youtu.be
 
 
 
