@@ -19,7 +19,7 @@ Example:
 <div className='quote'></div>
 
 // Incorrect
-<div class='meaningful-text'></div>
+<div className='meaningful-text'></div>
 ```
 
 - You shouldn't set the external geometry (margin) or positioning for the block.
@@ -38,7 +38,7 @@ Example:
 // `header` block
 <header className='header'>
   {/* Nested `logo` block */}
-  <div class='logo'></div>
+  <div className='logo'></div>
 
   {/* Nested `nav` block */}
   <nav className='nav'></nav>
