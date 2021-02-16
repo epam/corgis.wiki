@@ -37,3 +37,7 @@ That is why we might want to use `localnet` to test our CI/CD pipeline.
 - NEAR Protocol on Coinmarketcap: https://coinmarketcap.com/currencies/near-protocol/
 - NEAR Discord server: https://discord.gg/GaFPQaU4
 - NEAR DEV Telegram chat: https://t.me/neardev
+
+## Workflow
+
+![Corgis Workflow](images/corgis-workflow.png)
