@@ -7,7 +7,7 @@ In this doc you can check React code styling and rules of components, context, p
 - Include only one React component per file. If you need a similar component, but not the same, you can create a module.
 - Always use JSX syntax and name files as `.jsx`, but not `.js`.
 - Do not use React.createElement unless you're initializing the app from a file that is not JSX.
-- Use `[prop-types](https://www.npmjs.com/package/prop-types)` package to props, if you need to pass an object of data you can add a separate interface in `types/`.
+- Use [`prop-types`](https://www.npmjs.com/package/prop-types) package to props, if you need to pass an object of data you can add a separate interface in `types/`.
 
 ## Functional Components
 
