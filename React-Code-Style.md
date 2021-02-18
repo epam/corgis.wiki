@@ -26,7 +26,7 @@ const HomePage = () => {
   };
 
   useEffect(() => {
-    getDisplayCorgis()
+    getDisplayCorgis();
   }, [getDisplayCorgis]);
 
   return (
