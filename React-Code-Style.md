@@ -25,7 +25,9 @@ const HomePage = () => {
     nearContext.signIn();
   };
 
-  useEffect(() => getDisplayCorgis(), [getDisplayCorgis]);
+  useEffect(() => {
+    getDisplayCorgis()
+  }, [getDisplayCorgis]);
 
   return (
     <div className='home'>
