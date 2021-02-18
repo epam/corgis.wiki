@@ -48,6 +48,10 @@ class HomePage extends Component {
     this.contractContext.getDisplayCorgis();
   }
 
+  componentDidUpdate() {
+    this.contractContext.getDisplayCorgis();
+  }
+
   render() {
     return (
       <div className='home'>
