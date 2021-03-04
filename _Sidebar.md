@@ -5,6 +5,7 @@
       <li>[[Corgis workflow|Corgis-workflow]]</li>
       <li>[[Nonfungible tokens|Nonfungible-tokens]]</li>
       <li>[[near-api-js and context workflow|near-api-js-and-context-workflow]]</li>
+      <li>[[View vs Change method|vies-vs-Change-methods]]</li>
     </ul>
   </li>
 </ul>
